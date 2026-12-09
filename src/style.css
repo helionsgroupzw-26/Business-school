@@ -800,3 +800,28 @@ button,a,input,select,textarea{touch-action:manipulation}
  .mari-support-form input,.mari-support-form select,.mari-support-form textarea{font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){.mari-faq-item *, .mari-milestones *{scroll-behavior:auto}}
+
+/* Acceptance announcement: private browser-only portrait generator */
+.mari-acceptance-page{max-width:1240px;padding-top:52px;padding-bottom:64px}
+.mari-acceptance-intro{max-width:800px;margin:0 0 30px}
+.mari-acceptance-intro h1{font-size:clamp(2rem,4.4vw,3.25rem);line-height:1.14;margin:14px 0}
+.mari-acceptance-intro p{font-size:1.04rem;line-height:1.7;color:#455569}
+.mari-acceptance-layout{display:grid;grid-template-columns:minmax(290px,410px) minmax(0,1fr);align-items:start;gap:30px}
+.mari-acceptance-controls{display:grid;gap:11px;min-width:0}
+.mari-acceptance-controls h2{margin:0 0 12px}
+.mari-acceptance-controls label{font-weight:700;font-size:.93rem}
+.mari-acceptance-controls input:not([type=range]),.mari-acceptance-controls select{width:100%;min-width:0;border:1px solid #bac7d8;border-radius:9px;padding:12px 13px;background:#fff;color:#17263d;font:inherit;box-sizing:border-box}
+.mari-acceptance-controls input[type=file]{font-size:.88rem}
+.mari-acceptance-controls input[type=range]{width:100%;accent-color:#123b79}
+.mari-acceptance-adjust{display:grid;gap:8px;margin:8px 0}
+.mari-acceptance-hint{font-size:.86rem;line-height:1.65;color:#546377;margin:4px 0 10px}
+.mari-acceptance-download{width:100%;text-align:center;justify-content:center;min-height:50px;margin:10px 0}
+.mari-acceptance-preview{min-width:0;padding:15px 14px 18px;background:#e9edf3;border-radius:18px;border:1px solid #dce4ef}
+.mari-acceptance-preview-label{margin:0 0 12px;letter-spacing:.10em;font-size:.73rem;font-weight:800;color:#3c506d}
+.mari-acceptance-preview canvas{width:100%;height:auto;display:block;background:#f9f8f5;border-radius:5px;box-shadow:0 10px 26px #1d324b24}
+.mari-acceptance-share{margin:34px 0 20px;max-width:980px}
+.mari-acceptance-share p{line-height:1.65}
+.mari-acceptance-share textarea{width:100%;box-sizing:border-box;min-height:210px;background:#f8fafc;border:1px solid #cbd5e2;border-radius:10px;color:#24334d;padding:15px;font:inherit;font-size:.92rem;line-height:1.55;resize:vertical}
+.mari-acceptance-share button{margin-top:10px}
+@media(max-width:850px){.mari-acceptance-layout{grid-template-columns:1fr;max-width:650px}.mari-acceptance-page{padding-top:30px}.mari-acceptance-intro{margin-bottom:20px}}
+@media(max-width:520px){.mari-acceptance-page{padding-top:23px}.mari-acceptance-layout{gap:20px}.mari-acceptance-preview{padding:10px}.mari-acceptance-controls input,.mari-acceptance-controls select{font-size:16px}.mari-acceptance-intro p{font-size:.95rem}}
